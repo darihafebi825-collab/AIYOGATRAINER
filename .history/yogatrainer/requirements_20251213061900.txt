@@ -1,0 +1,13 @@
+pip install numpy==1.24.3
+pip install pandas==2.1.1
+pip install opencv-python==4.12.0.88
+pip install opencv-contrib-python==4.12.0.88
+pip install mediapipe==0.10.21
+pip install tensorflow==2.13.0
+pip install keras==2.13.1
+pip install matplotlib==3.10.8
+pip install celluloid==0.2.0
+pip install pyshine==0.0.9
+pip install soundfile==0.11.0
+pip install sounddevice==0.5.3
+

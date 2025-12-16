@@ -1,0 +1,14 @@
+numpy==1.24.3
+pandas==2.1.1
+opencv-python==4.12.0.88
+opencv-contrib-python==4.12.0.88
+mediapipe==0.10.21
+tensorflow==2.13.0
+keras==2.13.1
+matplotlib==3.10.8
+celluloid==0.2.0
+pyshine==0.0.9
+soundfile==0.11.0
+sounddevice==0.5.3
+
+

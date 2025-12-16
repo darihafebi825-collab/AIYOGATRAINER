@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+opencv-python
+opencv-contrib-python
+mediapipe
+tensorflow
+keras
+protobuf
+matplotlib
+celluloid
+pyshine
+soundfile
+sounddevice
